@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>个人主页 | 数学</title>
+
+<script>
+MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']]
+  }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 780px;
+  margin: 60px auto;
+  padding: 0 25px;
+  background: #ffffff;
+  color: #292929;
+  font-family: "Noto Serif SC", "Songti SC",
+               "SimSun", serif;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+nav a {
+  margin-left: 15px;
+  color: #666666;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #315f8c;
+}
+
+h1 {
+  font-size: 34px;
+  font-weight: normal;
+  margin-bottom: 5px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: normal;
+  margin-top: 38px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+a {
+  color: #315f8c;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.subtitle {
+  color: #888888;
+  font-size: 14px;
+}
+
+.intro {
+  margin-top: 45px;
+}
+
+ul {
+  padding-left: 23px;
+}
+
+li {
+  margin: 5px 0;
+}
+
+.formula {
+  padding: 15px;
+  margin: 15px 0;
+  background: #f8f9fa;
+  overflow-x: auto;
+}
+
+footer {
+  margin-top: 65px;
+  padding-top: 15px;
+  border-top: 1px solid #eeeeee;
+  color: #999999;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  header {
+    display: block;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  nav a {
+    margin-left: 0;
+    margin-right: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div>个人学术主页</div>
+
+  <nav>
+    <a href="#about">关于</a>
+    <a href="#interests">兴趣</a>
+    <a href="#notes">笔记</a>
+    <a href="#contact">联系</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="intro">
+    <h1>李林皓</h1>
+
+    <div class="subtitle">
+      数学学习者 · 数学爱好者
+    </div>
+
+    <p>
+      欢迎来到我的个人主页。
+     <p>
+     这里记录我的数学学习经历、整理的数学笔记、读书感悟与零散思考。
+      <p>
+      偏爱纯粹数学，享受定义与推导里严谨的逻辑，慢慢读、慢慢证，把学习路上的收获留存于此。
+    </p>
+  </section>
+
+  <section id="about">
+    <h2>个人简介</h2>
+
+    <p>
+     本科并非数学专业，出于热爱自学基础数学，喜欢分析、代数与严谨的证明，习惯整理笔记与习题。
+    </p>
+     对数学分析、高等代数及数论等方向感兴趣。
+    </p>
+
+    <p>
+      希望通过持续的阅读、思考与写作，
+      逐步建立系统的数学知识体系。
+    </p>
+
+    <p>
+      教育经历：成都工业学院 | 机械工程 本科，2020–2024
+    </p>
+  </section>
+
+  <section id="interests">
+    <h2>研究兴趣</h2>
+
+    <ul>
+      <li>数学分析</li>
+      <li>高等代数</li>
+      <li>抽象代数</li>
+      <li>解析数论</li>
+      <li>代数几何</li>
+    </ul>
+  </section>
+
+  <section id="notes">
+    <h2>数学笔记</h2>
+
+    <ul>
+      <li>
+        <a href="#">数学分析笔记</a>
+      </li>
+
+      <li>
+        <a href="#">高等代数笔记</a>
+      </li>
+
+      <li>
+        <a href="#">抽象代数笔记</a>
+      </li>
+
+      <li>
+        <a href="#">数论学习笔记</a>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>数学随笔</h2>
+
+    <ul>
+      <li>
+        关于数学学习的一些思考
+      </li>
+
+      <li>
+        数学书籍阅读记录
+      </li>
+
+      <li>
+        数学问题与解题心得
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>数学公式</h2>
+
+    <p>
+      数学之美，往往体现在简洁而深刻的表达之中。
+    </p>
+
+    <div class="formula">
+      $$e^{i\pi}+1=0$$
+    </div>
+
+    <div class="formula">
+      $$\lim_{n\to\infty}
+      \left(1+\frac{1}{n}\right)^n=e$$
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>联系方式</h2>
+
+    <p>
+      邮箱：
+      <a href="mailto:your-email@example.com">
+        mathsloverlilinhaol@gmail.com
+      </a>
+    </p>
+
+    <p>
+      GitHub：
+      <a href="https://github.com/linhao231035">
+        我的 GitHub
+      </a>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 李林皓 · 个人主页
+</footer>
+
+</body>
+</html>
